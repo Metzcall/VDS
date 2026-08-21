@@ -1,3 +1,19 @@
+HA operations en WebUI 8.0:
+
+ 
+
+Marc Sangenis nuevo PS! 
+Forticlient 8.0 - No new features for VPN Only - Matriz funcionalidades por cliente https://docs.fortinet.com/document/forticlient/8.0.0/administration-guide/269675/forticlient-feature-comparison
+FortiAuthenticator Cloud EOO - Consolidada plataforma de autenticación en FortiIdentity Cloud FortiAuthenticator Cloud – End of Order Announcements | Community
+Malware dirigido a la Península Ibérica https://www.fortinet.com/blog/threat-research/analysis-of-ongoing-ousaban-attacks-targeting-the-iberian-peninsula
+IoCs FortiBleed: https://fortiguard.fortinet.com/psirt/FG-IR-26-060 (tabla)
+FSSO Syslog source https://docs.fortinet.com/document/fortigate/8.0.0/administration-guide/492458/fsso-using-syslog-as-source
+Privado Disable auto-upgrade: https://community.fortinet.com/t5/FortiGate/Technical-Tip-Disable-auto-upgrade-for-unlicensed-FortiGates/ta-p/414696
+FortiSOC Live demo! Support — Services — FortiSOC Cloud
+FortiVault! https://metzcall.github.io/fortivault/
+Report amenazas mundial fútbol https://www.fortinet.com/content/dam/fortinet/assets/threat-reports/report-fifa-world-cup-2026-cyberthreat-landscape.pdf
+Nota de prensa 8.0 (IA, Quantum SASE) https://www.fortinet.com/corporate/about-us/newsroom/press-releases/2026/fortinet-introduces-fortios-8-expand-secure-networking-with-secure-ai-controls-fabric-based-ai-agents-flexible-sase-and-simplified-sdwan
+Doc OFICIAL FortiBleed (19/06 Carl Winsor) https://www.fortinet.com/blog/psirt-blogs/analysis-of-reported-credential-compromise-of-fortigate-devices
 Certificaciones activas/disponibles/futuras (con los cambios del 1 de Julio) https://training.fortinet.com/local/cert/my/roadmap.php
 Nueva herramienta de upgrade https://docs.fortinet.com/upgrade-tool/fortigate
 FortiOS 7.6.7 liberado el 2 de junio https://docs.fortinet.com/document/fortigate/7.6.7/fortios-release-notes/743723
