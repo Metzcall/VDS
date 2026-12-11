@@ -1,7 +1,70 @@
+Check logs admins:
+execute log filter category event
+execute log filter field subtype admin
+execute log display
+
+Parches AI  https://www.fortinet.com/blog/ciso-collective/fortinet-releases-security-hardening-release-for-multiple-products
+Fixes críticos y de severidad alta.
+La IA permite a atacantes hacer ingeniería inversa de parches y crear exploits en horas o días.
+El patch diffing revela dónde estaba el fallo una vez publicado el parche.
+La IA puede encadenar vulnerabilidades de baja severidad hasta conseguir una explotable más grave.
+Release notes FGT https://docs.fortinet.com/document/fortigate/7.6.8/fortios-release-notes/936594
+FortiProxy 7.4.15 https://docs.fortinet.com/document/fortiproxy/7.4.15/release-notes/146706/introduction
+7.6.8 - 30G "This Firmware didn't pass the signature verification." https://community.fortinet.com/fortigate-3/fortigate-30-31g-platform-unable-to-upgrade-to-fortios-7-6-8-this-firmware-didn-t-pass-the-signature-verification-230865
+7.6.8 - Admin SSO Fails https://community.fortinet.com/fortigate-3/administrator-sso-authentication-fails-after-upgrade-to-fortios-7-6-8-230826
+7.6.8 (JdEx) - 180X-F ports https://community.fortinet.com/fortigate-3/1gbe-sfp-ports-may-fail-to-forward-traffic-on-fortigate-1800f-1801f-after-upgrading-to-fortios-version-7-6-8-230759
+7.6.8 - Copilot con Explicit Proxy https://community.fortinet.com/fortigate-3/copilot-is-not-usable-after-an-upgrade-to-version-7-6-8-while-the-explicit-proxy-is-in-use-230878
+
+IPs duplicadas en túneles dialup https://community.fortinet.com/fortigate-3/dial-up-ipsec-vpn-clients-assigned-duplicate-ip-addresses-230985  
+
+
+Vulnerabilidad PHP2Shell:
+Resumen https://fortiguard.fortinet.com/psirt/FG-IR-26-186
+Búsqueda https://fortiguard.fortinet.com/threatintel-search?q=php2shell
+
+[UPDATE] FML FG-IR-26-175 https://fortiguard.fortinet.com/psirt/FG-IR-26-175, nuevo workaround, disable IBE, block POST requests to /ibe that contain '../'
+Nueva build 7.4.3 de FortiClient (VPN Only) para vulnerabilidad https://fortiguard.fortinet.com/psirt/FG-IR-26-156
+Troubleshooting CLI 8.0 https://docs.fortinet.com/document/fortigate/8.0.0/cli-troubleshooting-cheat-sheet/420966/cli-troubleshooting-cheat-sheet
+
+AUTOUPGRADE exe federated-upgrade cancel
+Si el autoupgrade está programado se ejecuta siempre — Incluso si hemos subido a 7.6, si tiene programada 7.4.última lo ejecuta igual.
+    Si no permite cancelar (normalmente en clúster) — Hay que balancear y exe federated-upgrade cancel
+    Otro workaround — Cargar backup sin contexto autoupdate
+Verificación — exe federated-upgrade status — Output: 
+        Global devices:
+        Local devices:
+        Includes this FortiGate: no
+        Local status: disabled
+Workaround de FMG vacío no funciona!
+
+Comando Tree, descubre todos los comandos disponibles https://docs2.fortinet.com/document/fortigate/7.6.0/cli-reference/84566/fortios-cli-reference#fortigate-model
+Guía SAML para FCL https://community.fortinet.com/forticlient-4/technical-tip-forticlient-saml-authentication-configuration-demystified-194700
+UPDATED: Error Extensión ISP, CRL Certificados FortiGuard Anycast - Licencias fallan por librería OpenSSL afectación MASIVA - https://community.fortinet.com/fortigate-3/technical-tip-fortigate-unable-to-access-several-fortiguard-services-due-to-crl-scope-errors-september-2026-229879 Rollback de DIGICert
+FortiManagement Cloud https://www.fortinet.com/lat/products/smallbusiness/fortimanagement-cloud 
+FAZ 8.0.1 https://www.fortinet.com/lat/products/smallbusiness/fortimanagement-cloud
+Mensaje corp Fortinet sobre mythos https://www.fortinet.com/blog/ciso-collective/update-on-fortinet-use-of-frontier-ai
+FortiOS 7.2 EoS 30/09. https://community.fortinet.com/fortigate-3/technical-tip-long-term-support-extended-end-of-support-on-fortios-v6-4-v7-2-and-v7-6-178872 only applies to users with FortiCare Elite subscriptions.
+Versiones recomendadas FOS https://community.fortinet.com/fortigate-3/technical-tip-recommended-release-for-fortios-116639
+7 Day grace period - Factory reset lo recupera https://docs.fortinet.com/document/fortigate/7.6.0/new-features/509319/seven-day-setup-period-for-gui-and-cli-configuration-7-6-7
+FIX - Firewall policy GUI stuck https://community.fortinet.com/fortigate-3/troubleshooting-tip-the-firewall-policy-gui-page-gets-stuck-in-loading-state-on-fortios-v7-6-7-228532
+Nuevo Gartner MQ Firewall https://www.fortinet.com/resources/analyst-reports/gartner-magic-quadrant-hmf
+FortiSASE con Telefónica https://telefonicatech.com/actualidad/fortisase
+FortiAuthenticator Cloud + FortiToken Cloud EOO —> FortiIdentity Cloud https://www.fortinet.com/products/identity-access-management/fortiidentity-cloud
+Timeout Push notifications y Trusted hosts https://community.fortinet.com/fortigate-3/troubleshooting-tip-fortitoken-mobile-push-approval-times-out-with-admin-trusted-hosts-229657
+Android IKE2 SAML MFA https://community.fortinet.com/fortigate-3/technical-tip-forticlient-vpn-android-fails-to-establish-a-vpn-connection-with-ikev2-and-saml-with-mfa-enabled-226672
+Fortinet adquiere virtueai https://www.virtueai.com/
+Config-error-log ISDB https://community.fortinet.com/fortigate-3/technical-tip-after-fortios-upgrade-config-error-log-shows-certain-isdb-objects-are-now-obsolete-229514
+Policy routes vs SDWan Routes https://community.fortinet.com/fortigate-3/troubleshooting-tip-identifying-policy-route-and-sd-wan-rule-entries-in-cli-output-229499
+Debug túnel SDWAN https://community.fortinet.com/fortigate-3/troubleshooting-tip-traffic-cannot-pass-through-ipsec-tunnel-with-sd-wan-traffic-steering-229502
+VMs necesitan acceso a FortiGuard (vía FMG o directo) 30 días de periodo de gracia https://docs.fortinet.com/document/fortigate/7.6.7/administration-guide/416169/vm-license
+https://docs.fortinet.com/document/fortigate/7.6.7/administration-guide/492260/using-a-proxy-server-to-connect-to-the-fortiguard-distribution-network
+Entornos Air-Gapped ya no hay que abrir ticket, .lic se descarga directamente https://docs.fortinet.com/document/fortigate/7.6.7/administration-guide/32287/licensing-in-air-gap-environments
+Fortigate 1200G https://www.youtube.com/watch?v=N8lNdzLOXhs&t=14s
+FortiAI-Assist + CodeLab - Le preguntas en lenguaje natural → genera CLI → lo pruebas en el Code Lab → lo ejecutas directamente (Video) https://video.fortinet.com/products/fortigate/8.0/fortios-8-0-integration-with-fortiai (Documentación) https://docs.fortinet.com/document/fortigate/8.0.0/new-features/18007/fortiai-assistant-and-cli-code-lab
+Categoría Agentic AI - MCP & A2A https://docs.fortinet.com/document/fortigate/8.0.0/new-features/845410/agentic-ai-protocol-support-in-fortios
+
+
 HA operations en WebUI 8.0:
-
- 
-
 Marc Sangenis nuevo PS! 
 Forticlient 8.0 - No new features for VPN Only - Matriz funcionalidades por cliente https://docs.fortinet.com/document/forticlient/8.0.0/administration-guide/269675/forticlient-feature-comparison
 FortiAuthenticator Cloud EOO - Consolidada plataforma de autenticación en FortiIdentity Cloud FortiAuthenticator Cloud – End of Order Announcements | Community
